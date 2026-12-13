@@ -50,7 +50,7 @@
     "\n",
     "\n",
     "if __name__=='__main':\n",
-    "    application=ApplicationBuilder().token('8367197306:AAGdjIu6DFqC1q4SQ32PHCk5tLuqxrFqcAY').build()\n",
+    "    application=ApplicationBuilder().token('').build()\n",
     "    start_handler = CommandHandler('start', start)\n",
     "    application.add_handler(start_handler)\n",
     "    start_handler = CommandHandler('test', test)\n",
